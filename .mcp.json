@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roadtoc1": {
+      "command": "npx",
+      "args": ["--no-install", "tsx", "apps/server/src/mcp.ts"]
+    }
+  }
+}

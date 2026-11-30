@@ -1,0 +1,44 @@
+{
+  "project_name": "roadtoc1",
+  "scan_paths": [
+    "."
+  ],
+  "tests": {
+    "dir": "tests",
+    "cwd": ".",
+    "stack": "vitest",
+    "layout": {
+      "unidad": [
+        "packages/shared/src/*.test.ts",
+        "apps/server/src/*.unit.test.ts",
+        "apps/web/src/*.test.ts"
+      ],
+      "integracion": [
+        "apps/server/src/*.test.ts"
+      ]
+    }
+  },
+  "source_dirs": [
+    "packages/shared/src",
+    "apps/server/src",
+    "apps/web/src"
+  ],
+  "third_party_paths": [],
+  "archived_paths": [],
+  "production_dependency_files": [
+    "package.json",
+    "package-lock.json",
+    "apps/server/package.json",
+    "apps/web/package.json",
+    "packages/shared/package.json"
+  ],
+  "semgrep_rules": [
+    "p/default"
+  ],
+  "trivy_scanners": [
+    "vuln",
+    "misconfig"
+  ],
+  "commit_guard": true,
+  "triaje_dias": 15
+}

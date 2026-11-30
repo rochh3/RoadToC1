@@ -1,0 +1,100 @@
+/*
+ * RoadToC1 — design tokens.
+ * Papel cálido, tinta azul profundo y un acento ocre. Sin degradados ni sombras marcadas: el contraste lo dan
+ * la tipografía, los filetes de 1px y el espacio.
+ */
+:root {
+  /* Superficies */
+  --paper: #f6f4ef;
+  --surface: #ffffff;
+  --surface-sunk: #efece5;
+  --line: #e2ddd2;
+  --line-strong: #cbc4b5;
+
+  /* Tinta */
+  --ink: #17212c;
+  --ink-2: #47515d;
+  --ink-3: #7d858e;
+  --ink-inverse: #f6f4ef;
+
+  /* Marca */
+  --brand: #1f3a5f;
+  --brand-hover: #18304f;
+  --brand-soft: #e6ebf1;
+  --accent: #b8913f;
+
+  /* Estados */
+  --correct: #2e6a4c;
+  --correct-soft: #e3efe8;
+  --incorrect: #a03a31;
+  --incorrect-soft: #f6e5e2;
+  --flag: #b7791f;
+  --mark: #f3e3a0;
+
+  /* Tipografía */
+  --font-serif: "Source Serif 4 Variable", "Source Serif 4", Georgia, "Times New Roman", serif;
+  --font-sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.8125rem;
+  --text-base: 0.9375rem;
+  --text-md: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.625rem;
+  --text-2xl: 2.25rem;
+
+  /* Texto del examen (ajustable por el usuario) */
+  --reading-size: 1.125rem;
+  --reading-leading: 1.75;
+  --measure: 68ch;
+
+  /* Espaciado (escala de 4) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+
+  --radius: 3px;
+  --radius-lg: 6px;
+  --shadow: 0 1px 2px rgb(23 33 44 / 0.06);
+  --focus: 0 0 0 2px var(--surface), 0 0 0 4px var(--brand);
+
+  --header-h: 56px;
+  --footer-h: 64px;
+  --content-max: 1120px;
+
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --paper: #12171d;
+  --surface: #191f27;
+  --surface-sunk: #0f1418;
+  --line: #29313b;
+  --line-strong: #3a4450;
+
+  --ink: #e7e3da;
+  --ink-2: #b2b0a9;
+  --ink-3: #7f848a;
+  --ink-inverse: #12171d;
+
+  --brand: #9db7d8;
+  --brand-hover: #b8cbe4;
+  --brand-soft: #1f2a38;
+  --accent: #d1ab5e;
+
+  --correct: #7cbf9b;
+  --correct-soft: #1c2c24;
+  --incorrect: #e08a80;
+  --incorrect-soft: #33201e;
+  --flag: #e0a650;
+  --mark: #5a4d1c;
+
+  --shadow: none;
+  color-scheme: dark;
+}

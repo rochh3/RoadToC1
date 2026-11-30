@@ -1,0 +1,165 @@
+/*
+ * Móvil: barra de pestañas abajo (como una app), objetivos táctiles cómodos, tablas que caben y campos a 16px
+ * (en iPhone, un campo de menos de 16px hace zoom al tocarlo).
+ */
+
+.tabbar,
+.sheet,
+.sheet-backdrop {
+  display: none;
+}
+
+@media (max-width: 760px) {
+  /* Cabecera: solo la marca y el botón de tema pasan a la hoja «More». */
+  .topbar .nav,
+  .topbar-tools {
+    display: none;
+  }
+  .topbar-inner .wordmark-text {
+    display: inline;
+  }
+
+  .shell {
+    padding-bottom: calc(60px + env(safe-area-inset-bottom));
+  }
+  .page {
+    padding-top: var(--s-5);
+  }
+
+  .tabbar {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 40;
+    height: calc(60px + env(safe-area-inset-bottom));
+    padding-bottom: env(safe-area-inset-bottom);
+    background: var(--surface);
+    border-top: 1px solid var(--line);
+  }
+  .tab {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    border: 0;
+    background: none;
+    color: var(--ink-3);
+    font: 500 11px/1 var(--font-sans);
+    letter-spacing: 0.01em;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tab.active {
+    color: var(--brand);
+  }
+  .tab.active svg {
+    stroke-width: 2.2;
+  }
+
+  .sheet-backdrop {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: 38;
+    background: rgb(0 0 0 / 0.25);
+  }
+  .sheet {
+    display: grid;
+    position: fixed;
+    left: 8px;
+    right: 8px;
+    bottom: calc(68px + env(safe-area-inset-bottom));
+    z-index: 39;
+    padding: var(--s-2);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-lg);
+    box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+  }
+  .sheet-link {
+    display: flex;
+    align-items: center;
+    gap: var(--s-3);
+    min-height: 48px;
+    padding: 0 var(--s-3);
+    border: 0;
+    border-radius: var(--radius);
+    background: none;
+    color: var(--ink);
+    font: 500 var(--text-base, 1rem) var(--font-sans);
+    text-align: left;
+    cursor: pointer;
+  }
+  .sheet-link.active {
+    color: var(--brand);
+    background: var(--brand-soft);
+  }
+  .sheet-status {
+    display: flex;
+    align-items: center;
+    gap: var(--s-2);
+    margin: var(--s-1) 0 0;
+    padding: var(--s-2) var(--s-3) var(--s-1);
+    border-top: 1px solid var(--line);
+    font-size: var(--text-sm);
+    color: var(--ink-3);
+  }
+  .colophon-link {
+    display: none;
+  }
+
+  /* Objetivos táctiles. */
+  .btn {
+    min-height: 40px;
+  }
+  .link-btn {
+    min-height: 36px;
+  }
+
+  /* Tablas: fuera las columnas secundarias. */
+  .ex-table .hide-sm {
+    display: none;
+  }
+  .ex-table th,
+  .ex-table td {
+    padding-left: var(--s-2);
+    padding-right: var(--s-2);
+  }
+  .ex-table th:first-child,
+  .ex-table td:first-child {
+    padding-left: 0;
+  }
+  .ex-table th:last-child,
+  .ex-table td:last-child {
+    padding-right: 0;
+  }
+}
+
+/* iPhone: sin zoom al tocar un campo. */
+@media (max-width: 760px) and (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]),
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* Botones de pregunta del examen: que quepan 8 junto a «Check». */
+@media (max-width: 420px) {
+  .qnav {
+    gap: 3px;
+  }
+  .qnav-btn {
+    width: 30px;
+  }
+}
+
+@media (max-width: 600px) {
+  .conn-head {
+    flex-wrap: wrap;
+  }
+}

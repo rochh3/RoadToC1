@@ -1,0 +1,27 @@
+{
+  "name": "roadtoc1",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,web -c gray,blue \"npm run dev -w @roadtoc1/server\" \"npm run dev -w @roadtoc1/web\"",
+    "phone": "npm run build -w @roadtoc1/web && npm run phone -w @roadtoc1/server",
+    "claude": "claude --dangerously-load-development-channels server:roadtoc1",
+    "test": "vitest run",
+    "typecheck": "tsc -p packages/shared && tsc -p apps/server && tsc -p apps/web",
+    "seed": "npm run seed -w @roadtoc1/server"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

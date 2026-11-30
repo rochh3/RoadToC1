@@ -1,0 +1,15 @@
+{
+  "_info": "Decisiones ya tomadas sobre los hallazgos de seguridad (plugin devsecops). Lo mantiene triaje.py: no lo edites a mano y commitéalo para que todo el equipo comparta las decisiones. De los reales confirmados solo se guarda la huella, y de los aceptados (reales que se asumen por ahora) ni título ni fichero, para no dejar en git un mapa de vulnerabilidades.",
+  "falsos_positivos": {
+    "semgrep:3723d2a7ba613ea2": {
+      "herramienta": "semgrep",
+      "titulo": "javascript.lang.security.audit.detect-non-literal-regexp.detect-non-literal-regexp",
+      "fichero": "packages/shared/src/grading.ts",
+      "motivo": "El texto se escapa con escapeRe antes de crear la RegExp: el patrón es siempre literal (sin cuantificadores del usuario), así que no hay ReDoS; además la app solo corre en local para un usuario",
+      "quien": "claude",
+      "fecha": "2026-11-21",
+      "contexto": "265865a6af4f"
+    }
+  },
+  "reales_confirmados": {}
+}
