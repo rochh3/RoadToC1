@@ -2,10 +2,10 @@
 
 # 🎓 RoadToC1
 
-**Tu plataforma local para preparar el C1 Advanced, con un tutor de IA que conoce tus fallos.**
+**Your local practice platform for the C1 Advanced exam, with an AI tutor that knows your mistakes.**
 
-Practica el *Reading and Use of English* con una interfaz que imita la del examen, mira en qué
-fallas, estima tu nota en la Cambridge English Scale y repasa vocabulario. Todo en tu ordenador.
+Practise *Reading and Use of English* in an interface modelled on the real exam, see exactly where you lose
+marks, estimate your score on the Cambridge English Scale and build your vocabulary, all on your own computer.
 
 ![React](https://img.shields.io/badge/React_19-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -18,172 +18,175 @@ fallas, estima tu nota en la Cambridge English Scale y repasa vocabulario. Todo 
 ![License](https://img.shields.io/badge/license-AGPL--3.0-blue?style=flat-square)
 ![Node](https://img.shields.io/badge/node-%E2%89%A524-339933?style=flat-square&logo=node.js&logoColor=white)
 
-<img src="docs/screenshots/home.png" alt="Pantalla principal de RoadToC1" width="900">
+<img src="docs/screenshots/home.png" alt="RoadToC1 home screen" width="900">
 
 </div>
 
 ---
 
-## ✨ Qué es
+## ✨ What it is
 
-RoadToC1 nació para preparar el C1 Advanced con algo mejor que PDFs y hojas de respuestas: una app que
-**se parece al examen real**, **corrige al instante**, **recuerda cada fallo** y te dice **qué repasar**.
+I built RoadToC1 to prepare for the C1 Advanced with something better than PDFs and answer keys: an app that
+**looks like the real exam**, **marks your answers instantly**, **remembers every mistake** and tells you **what
+to review next**.
 
-- 📄 **Importa tus propios PDFs** de práctica: Claude los lee y los convierte en ejercicios interactivos.
-- 🧑‍🏫 **Tutor de IA por ejercicio**: pregúntale por qué una respuesta es la correcta. Nunca te da la clave antes de entregar.
-- 📊 **Estadísticas por categoría gramatical** para saber exactamente dónde pierdes puntos.
-- 🔒 **100 % local**: tus datos se quedan en tu máquina (SQLite) y no hace falta una clave de API.
+- 📄 **Import your own practice PDFs.** Claude reads them and turns them into interactive exercises.
+- 🧑‍🏫 **An AI tutor for every exercise.** Ask why an answer is right. It never gives away the key before you submit.
+- 📊 **Stats by grammar and vocabulary area** show exactly where you lose marks.
+- 🔒 **100% local.** Your data stays on your machine (SQLite) and you don't need an API key.
 
-## 📸 Un vistazo
+## 📸 A quick look
 
 <table>
   <tr>
     <td width="50%">
-      <h3>📖 Interfaz de examen</h3>
-      Pantalla dividida para Reading, huecos para Use of English, cronómetro, subrayador,
-      marcar preguntas y tamaño de letra ajustable. Cubre las Parts 1–8.
+      <h3>📖 Exam-style interface</h3>
+      Split screen for Reading, gap fills for Use of English, a timer, a highlighter, question flags and
+      adjustable text size. Covers Parts 1–8.
     </td>
-    <td width="50%"><img src="docs/screenshots/reading.png" alt="Ejercicio de Reading Part 5"></td>
+    <td width="50%"><img src="docs/screenshots/reading.png" alt="Reading Part 5 exercise"></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/progress.png" alt="Página de progreso"></td>
+    <td><img src="docs/screenshots/progress.png" alt="Progress page"></td>
     <td>
-      <h3>📊 Dónde pierdes puntos</h3>
-      Aciertos por área (collocations, passive voice, linkers…), de la más floja a la más fuerte,
-      con tus propias notas al lado. Además, tiempo de práctica, racha e histórico de notas.
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🎯 Tu nota en la escala Cambridge</h3>
-      Estimación de 142 a 210 a partir de tu práctica, con las bandas B2 / C / B / A, y una calculadora
-      para las cinco secciones del examen.
-    </td>
-    <td><img src="docs/screenshots/score.png" alt="Estimación en la Cambridge English Scale"></td>
-  </tr>
-  <tr>
-    <td><img src="docs/screenshots/vocab.png" alt="Vocabulario por temas"></td>
-    <td>
-      <h3>🗂️ Vocabulario C1 por temas</h3>
-      Casi 400 palabras y expresiones, con más peso en salud, aeropuertos, sociedad y moda.
-      Flashcards con repetición espaciada y cuatro tipos de quiz.
+      <h3>📊 Where you lose marks</h3>
+      Accuracy by area (collocations, passive voice, linkers…), weakest first, with your own notes next to
+      each one. It also shows practice time, your streak and your score history.
     </td>
   </tr>
   <tr>
     <td>
-      <h3>📝 Apuntes y Obsidian</h3>
-      Plantillas de Writing (essay, review, report, proposal, letter), chuleta de conectores y una
-      nota por tema gramatical que se sincroniza con tu vault de Obsidian. El tutor también las consulta.
+      <h3>🎯 Your Cambridge scale score</h3>
+      A 142–210 estimate based on your practice, with the B2 / C / B / A bands, plus a calculator for all
+      five papers of the exam.
     </td>
-    <td><img src="docs/screenshots/notes.png" alt="Apuntes y plantillas de writing"></td>
+    <td><img src="docs/screenshots/score.png" alt="Cambridge English Scale estimate"></td>
   </tr>
   <tr>
-    <td><img src="docs/screenshots/dark.png" alt="Modo oscuro en Reading Part 7"></td>
+    <td><img src="docs/screenshots/vocab.png" alt="Topic vocabulary"></td>
     <td>
-      <h3>🌙 Modo oscuro y simulacros</h3>
-      Simulacros cronometrados del paper completo (90 min) o por partes, con entrega automática.
-      Repasos que se centran en tus fallos abiertos.
+      <h3>🗂️ C1 vocabulary by topic</h3>
+      Almost 400 words and phrases, with extra focus on health, airports, society and fashion.
+      Spaced-repetition flashcards and four quiz modes.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <h3>📝 Notes and Obsidian</h3>
+      Writing templates (essay, review, report, proposal, letter), a cheat sheet of linkers and one note per
+      grammar topic, synced with your Obsidian vault. The tutor reads them too.
+    </td>
+    <td><img src="docs/screenshots/notes.png" alt="Notes and writing templates"></td>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/dark.png" alt="Dark mode on Reading Part 7"></td>
+    <td>
+      <h3>🌙 Dark mode and mock exams</h3>
+      Timed mocks of the full paper (90 min) or single parts, submitted automatically when time runs out.
+      Review sessions focus on the mistakes you haven't fixed yet.
     </td>
   </tr>
 </table>
 
 <div align="center">
-  <h3>📱 También en el móvil</h3>
-  <p>Con <code>npm run phone</code> la app se sirve en tu red local y el móvil se vincula con un PIN de 6 dígitos.</p>
-  <img src="docs/screenshots/mobile.png" alt="Vista móvil" width="280">
+  <h3>📱 Works on your phone too</h3>
+  <p><code>npm run phone</code> serves the app on your home network. Your phone pairs with a 6-digit PIN.</p>
+  <img src="docs/screenshots/mobile.png" alt="Mobile view" width="280">
 </div>
 
 ---
 
-## 🚀 Puesta en marcha
+## 🚀 Getting started
 
-### Requisitos
+### Requirements
 
 | | |
 |---|---|
-| **Node.js** | 24 o superior |
-| **Claude Code** | Solo para importar PDFs y usar el tutor; el resto funciona sin él |
-| **poppler-utils** | Solo si tus PDFs son escaneados: `sudo apt install poppler-utils` |
+| **Node.js** | 24 or later |
+| **Claude Code** | Only needed to import PDFs and use the tutor. Everything else works without it |
+| **poppler-utils** | Only for scanned PDFs: `sudo apt install poppler-utils` |
 
-### 1. Instalar y arrancar
+### 1. Install and run
 
 ```bash
 git clone https://github.com/rochh3/RoadToC1.git
 cd RoadToC1
 npm install
-npm run seed     # opcional: un ejercicio de muestra por parte
+npm run seed     # optional: one sample exercise per part
 npm run dev      # → http://127.0.0.1:5173
 ```
 
-### 2. Conectar el tutor de IA (opcional)
+### 2. Connect the AI tutor (optional)
 
-En otra terminal, desde la carpeta del proyecto:
-
-```bash
-npm run claude   # Claude Code con el canal de RoadToC1 activado
-```
-
-La primera vez, Claude Code te pedirá aprobar el servidor MCP `roadtoc1` (definido en `.mcp.json`) y te avisará
-de que el canal es de desarrollo; acéptalo. Después comprueba la conexión en **Import → Test connection**. 🟢
-
-### 3. Usarlo en el móvil (opcional)
+In a second terminal, from the project folder:
 
 ```bash
-npm run phone    # compila la web y la sirve en tu red local (puerto 5180)
+npm run claude   # Claude Code with the RoadToC1 channel enabled
 ```
 
-Abre en el móvil la URL que aparece en la terminal y escribe el PIN. En Windows con WSL, abre antes el puerto
-ejecutando `scripts/open-phone-port.ps1` como administrador. La regla solo deja pasar tráfico de la red local.
+The first time, Claude Code asks you to approve the `roadtoc1` MCP server (defined in `.mcp.json`) and warns
+you that the channel is a development one. Accept it, then check the connection under
+**Import → Test connection**. 🟢
 
-### Comandos
+### 3. Use it on your phone (optional)
 
-| Comando | Qué hace |
+```bash
+npm run phone    # builds the web app and serves it on your home network (port 5180)
+```
+
+On your phone, open the URL printed in the terminal and enter the PIN. On Windows with WSL, first open the
+port by running `scripts/open-phone-port.ps1` as administrator. The rule only allows traffic from your local
+network.
+
+### Commands
+
+| Command | What it does |
 |---|---|
-| `npm run dev` | App y API en local (`:5173` / `:5174`) |
-| `npm run seed` | Carga los ejercicios de muestra |
-| `npm run claude` | Abre Claude Code conectado a la app (importador y tutor) |
-| `npm run phone` | Sirve la app en tu red local para usarla desde el móvil |
-| `npm test` | Ejecuta los 813 tests (Vitest) |
-| `npm run typecheck` | Comprueba los tipos de los tres paquetes |
+| `npm run dev` | Runs the app and API locally (`:5173` / `:5174`) |
+| `npm run seed` | Loads the sample exercises |
+| `npm run claude` | Opens Claude Code connected to the app (importer and tutor) |
+| `npm run phone` | Serves the app on your home network for phone use |
+| `npm test` | Runs the 813 tests (Vitest) |
+| `npm run typecheck` | Type-checks all three packages |
 
 ---
 
-## 🏗️ Cómo funciona
+## 🏗️ How it works
 
 ```
-┌──────────────┐   HTTP    ┌──────────────────┐   MCP (canal)   ┌──────────────┐
+┌──────────────┐   HTTP    ┌──────────────────┐  MCP (channel)  ┌──────────────┐
 │  apps/web    │ ────────▶ │   apps/server    │ ◀─────────────▶ │ Claude Code  │
-│  React 19    │           │  Hono + SQLite   │                 │ (tu sesión)  │
+│  React 19    │           │  Hono + SQLite   │                 │ (your login) │
 └──────────────┘           └──────────────────┘                 └──────────────┘
         │                           │
-        └────── packages/shared ────┘   esquemas Zod, corrección, escala Cambridge, vocabulario
+        └────── packages/shared ────┘   Zod schemas, marking, Cambridge scale, vocabulary
 ```
 
-La integración con la IA **no usa la API de Anthropic**. Cuando subes un PDF o le preguntas al tutor, la app
-avisa a tu sesión de Claude Code a través de un servidor MCP local. Claude responde con herramientas tipadas
-(`submit_exercises`, `tutor_reply`…) y el servidor valida todo con Zod antes de guardarlo.
+The AI integration **does not use the Anthropic API**. When you upload a PDF or ask the tutor a question, the
+app notifies your own Claude Code session through a local MCP server. Claude replies with typed tools
+(`submit_exercises`, `tutor_reply`…), and the server validates everything with Zod before saving it.
 
-| Carpeta | Contenido |
+| Folder | Contents |
 |---|---|
-| `packages/shared` | Catálogo de partes, taxonomía de categorías, esquema de ejercicios, corrección y vocabulario |
-| `apps/server` | API Hono, SQLite (`migrations/`), servidor MCP y canal (`src/mcp.ts`) |
-| `apps/web` | React: sistema de diseño (`src/styles/tokens.css`), páginas y componentes |
-| `data/` | Base de datos, PDFs importados y procesados. Local y fuera de git |
+| `packages/shared` | Part catalogue, category taxonomy, exercise schema, marking and vocabulary |
+| `apps/server` | Hono API, SQLite (`migrations/`), MCP server and channel (`src/mcp.ts`) |
+| `apps/web` | React: design system (`src/styles/tokens.css`), pages and components |
+| `data/` | Database plus imported and processed PDFs. Local only, never committed |
 
 ---
 
-## ⚖️ Aviso legal
+## ⚖️ Legal notice
 
-- **Sin afiliación.** RoadToC1 es un proyecto personal e independiente. No está afiliado a Cambridge University
-  Press & Assessment ni cuenta con su patrocinio o aval. "C1 Advanced" y "Cambridge English" son marcas de sus
-  titulares y aquí solo se mencionan para describir el examen que se practica.
-- **Contenido.** Los ejercicios de muestra (`npm run seed`) y el vocabulario son textos originales escritos para la
-  app. El repositorio no incluye material de exámenes oficiales. Lo que importe cada usuario (PDFs, ejercicios,
-  base de datos) se queda en `data/`, fuera de git, y es responsabilidad suya tener derecho a usarlo.
-- **Claude.** La integración usa tu propia sesión de Claude Code a través de un servidor MCP local. Está pensada para
-  uso personal: cada usuario necesita su propia cuenta.
+- **Not affiliated.** RoadToC1 is an independent personal project. It is not affiliated with, sponsored by or
+  endorsed by Cambridge University Press & Assessment. "C1 Advanced" and "Cambridge English" are trademarks of
+  their respective owners and are mentioned only to describe the exam this app helps you practise for.
+- **Content.** The sample exercises (`npm run seed`) and the vocabulary are original texts written for this app.
+  The repository contains no official exam material. Anything a user imports (PDFs, exercises, database) stays
+  in `data/`, outside git, and it is up to each user to make sure they have the right to use it.
+- **Claude.** The integration uses your own Claude Code session through a local MCP server. It is meant for
+  personal use, and each user needs their own account.
 
-## 📄 Licencia
+## 📄 License
 
-[GNU AGPL-3.0](LICENSE). Si modificas RoadToC1 y lo ofreces como servicio en red, tienes que publicar el código
-fuente de tu versión con la misma licencia.
+[GNU AGPL-3.0](LICENSE). If you modify RoadToC1 and offer it as a network service, you must publish the source
+code of your version under the same licence.
